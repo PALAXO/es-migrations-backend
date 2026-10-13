@@ -1,6 +1,6 @@
 {
   "name": "es-migrations-backend",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "description": "This is ES migration tool backend usable to update ES data/mapping/settings to the latest version.",
   "type": "module",
   "keywords": [],
@@ -17,18 +17,18 @@
   "scripts": {},
   "dependencies": {
     "bunyan": "1.8.15",
-    "es-odm": "7.0.0",
-    "lodash": "4.17.21",
+    "es-odm": "8.0.0",
+    "lodash": "4.18.1",
     "nconf": "0.13.0",
-    "stream-json": "1.9.1",
-    "uuid": "13.0.0"
+    "uuid": "14.0.3"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "3.3.3",
-    "@eslint/js": "9.39.1",
-    "@stylistic/eslint-plugin-js": "4.4.1",
-    "eslint": "9.39.1",
-    "eslint-plugin-jsdoc": "61.4.1",
-    "eslint-plugin-promise": "7.2.1"
+    "@eslint/eslintrc": "3.3.7",
+    "@eslint/js": "10.0.1",
+    "@stylistic/eslint-plugin": "5.10.0",
+    "eslint": "10.12.0",
+    "eslint-plugin-jsdoc": "65.3.2",
+    "eslint-plugin-promise": "7.3.0",
+    "globals": "17.13.0"
   }
 }
