@@ -29,7 +29,7 @@
     "optimizations": {
       "targetBulkSize": {
         "enabled": true,
-        "targetMB": 5,
+        "targetMB": 25,
         "sampleSize": 25
       },
       "alwaysNewIndices": {
